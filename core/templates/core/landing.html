@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inteligencia Artificial - Inicio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        h1 { font-size: 3rem; margin-bottom: 1rem; text-align: center; }
+        p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.8; text-align: center; }
+        a {
+            background: #7c3aed;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+        a:hover { background: #5b21b6; }
+    </style>
+</head>
+<body>
+    <h1>🤖 Inteligencia Artificial</h1>
+    <p>Explorá definiciones, redes neuronales y más.</p>
+    <a href="{% url 'login' %}">Ingresar</a>
+</body>
+</html>

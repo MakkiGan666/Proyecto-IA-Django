@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inteligencia Artificial - Contenido</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            color: white;
+            padding: 2rem;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        header h1 { font-size: 1.8rem; }
+        a.logout {
+            background: #dc2626;
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        a.logout:hover { background: #b91c1c; }
+        .section {
+            background: rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        h2 { font-size: 1.4rem; margin-bottom: 1rem; color: #a78bfa; }
+        h3 { font-size: 1.1rem; margin: 1rem 0 0.4rem; color: #c4b5fd; }
+        p { opacity: 0.85; line-height: 1.7; margin-bottom: 0.5rem; }
+        .autor { font-style: italic; opacity: 0.6; font-size: 0.9rem; }
+        ul { padding-left: 1.5rem; }
+        ul li { margin-bottom: 0.5rem; opacity: 0.85; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤖 Inteligencia Artificial</h1>
+        <a class="logout" href="{% url 'logout' %}">Cerrar sesión</a>
+    </header>
+
+    <div class="section">
+        <h2>📖 Definición de Inteligencia Artificial</h2>
+
+        <h3>John McCarthy (1956)</h3>
+        <p>La inteligencia artificial es la ciencia e ingeniería de hacer máquinas inteligentes, especialmente programas de computadora inteligentes.</p>
+        <p class="autor">— McCarthy, J. (1956). Proposal for the Dartmouth Summer Research Project on Artificial Intelligence.</p>
+
+        <h3>Stuart Russell y Peter Norvig (2010)</h3>
+        <p>La IA es el estudio de agentes que reciben percepciones del entorno y realizan acciones. Cada agente implementa una función que mapea secuencias de percepciones en acciones.</p>
+        <p class="autor">— Russell, S. & Norvig, P. (2010). Artificial Intelligence: A Modern Approach. 3ra ed.</p>
+
+        <h3>Marvin Minsky (1968)</h3>
+        <p>La inteligencia artificial es la ciencia de hacer que las máquinas hagan cosas que requerirían inteligencia si las hicieran los seres humanos.</p>
+        <p class="autor">— Minsky, M. (1968). Semantic Information Processing. MIT Press.</p>
+    </div>
+
+    <div class="section">
+        <h2>🧠 Redes Neuronales Artificiales</h2>
+        <p>Las redes neuronales artificiales (RNA) son modelos computacionales inspirados en el funcionamiento del cerebro humano. Están compuestas por nodos (neuronas) interconectados que procesan información mediante capas: entrada, ocultas y salida. Aprenden ajustando los pesos de las conexiones a través de un proceso llamado entrenamiento.</p>
+    </div>
+
+    <div class="section">
+        <h2>🗂️ Tipos de Redes Neuronales Artificiales</h2>
+        <ul>
+            <li><strong>Perceptrón (P):</strong> La red más simple, con una sola capa. Resuelve problemas de clasificación linealmente separables.</li>
+            <li><strong>Red Multicapa (MLP):</strong> Varias capas ocultas. Capaz de aprender relaciones no lineales mediante backpropagation.</li>
+            <li><strong>Red Convolucional (CNN):</strong> Especializada en el procesamiento de imágenes. Usa filtros para detectar patrones visuales.</li>
+            <li><strong>Red Recurrente (RNN):</strong> Diseñada para datos secuenciales como texto o audio. Tiene memoria de estados anteriores.</li>
+            <li><strong>LSTM (Long Short-Term Memory):</strong> Variante de RNN que resuelve el problema del gradiente desvaneciente en secuencias largas.</li>
+            <li><strong>Red Generativa Adversarial (GAN):</strong> Dos redes compiten entre sí: una genera datos falsos y la otra los discrimina.</li>
+            <li><strong>Autoencoder:</strong> Aprende representaciones comprimidas de los datos. Usado en reducción de dimensionalidad y detección de anomalías.</li>
+        </ul>
+    </div>
+</body>
+</html>
